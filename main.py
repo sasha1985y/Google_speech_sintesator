@@ -37,8 +37,8 @@ def text_to_speech(input_file, output_file, language=None):
         print(f"Произошла ошибка: {e}")
 
 if __name__ == "__main__":
-    input_file = "input.txt"
-    output_file = "fgets.mp3"
+    input_file = "name_your_input_file.txt"
+    output_file = "name_your_output_file.mp3"
 
     # Укажите язык (например, "ru" для русского или "en" для английского)
     # Если язык не указан, программа попытается определить его автоматически

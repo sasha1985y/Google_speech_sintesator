@@ -107,8 +107,8 @@ if __name__ == "__main__":
     
     # Если не сработает, раскомментируйте:
     text_to_speech(
-        "input.txt",
-        "sscanf.mp3",
+        "name_your_input_file.txt",
+        "name_your_output_file.mp3",
         language="ru",
         speed=200,
         use_google=True  # Если локально не работает

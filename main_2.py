@@ -74,8 +74,8 @@ if __name__ == "__main__":
     print(f"Текущая директория: {os.getcwd()}\n")
     
     text_to_speech_google(
-        "input.txt",
-        "fgetc.mp3",
+        "name_your_input_file.txt",
+        "name_your_output_file.mp3",
         language="ru",  # Явно укажите русский
         speed=1.5       # 0.5 = медленнее, 1.5 = быстрее
     )
